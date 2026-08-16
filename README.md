@@ -133,6 +133,7 @@ The patterns that defined loop-driven development.
 | **The Iteration Flywheel** | Evaluate quality → debug → change behaviour; tighten the eval step to speed every other step. | Hamel Husain | [hamel.dev](https://hamel.dev/blog/posts/evals/) |
 | **Model–Human Alignment Loop** | Iterate the LLM-judge critique prompt until model grades agree with human grades on 25–50 examples. | Hamel Husain | [hamel.dev](https://hamel.dev/blog/posts/evals/) |
 | **TDD Red-Green-Refactor (AI-assisted)** | Red→Green→Refactor for AI coding; each phase gates on a hard condition; fall back to manual if regen fails twice. | Paul Sobocinski (Thoughtworks) | [martinfowler.com](https://martinfowler.com/articles/exploring-gen-ai/06-tdd-with-coding-assistance.html) |
+| **The Agent QA Regression Loop** | Run a saved natural-language web/mobile flow; on failure, retain evidence, triage/fix, and rerun until it passes or the retry budget expires. | Vostride | [github](https://github.com/vostride/agent-qa) |
 
 ---
 
